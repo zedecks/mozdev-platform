@@ -75,6 +75,7 @@ As a community-first open-source network platform, we believe in sharing. If you
 We want you to be part of this movement! Whether you are a student writing your first line of code, a builder launching a startup, or an international contributor looking to share experience, you are welcome here.
 
 *   Read [CONTRIBUTING.md](CONTRIBUTING.md) to set up your local development environment.
+*   **Branching model**: All contributions must target the **`devlab`** branch. Direct pushes to **`main`** are protected.
 *   Explore [ROADMAP.md](ROADMAP.md) to see where we are headed.
 *   Review [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) to understand our community guidelines.
 

@@ -60,11 +60,14 @@ You can run the frontend and backend servers concurrently from the monorepo root
 *   **Start the backend API**: `pnpm api:dev` or run `php artisan serve` in `apps/api`.
 *   **Start the frontend**: `pnpm dev`.
 
----
+## 🌿 Branching Strategy & Protection
+To maintain the stability of the platform, we use the following branching model:
 
-## 🌿 Branch Naming Conventions
+*   **`main`**: The stable production branch. **Direct pushes are disabled (Branch Protection)**. Merges to `main` are only performed via Pull Requests from the `devlab` branch after rigorous review and verification.
+*   **`devlab`**: The active integration and development branch. **All developers must submit their pull requests targeting `devlab`**. This ensures new changes are tested together before being promoted to `main`.
+*   **Feature/Bugfix branches**: Created by contributors (e.g. `feature/my-feature` or `bugfix/fix-issue`) based off the `devlab` branch.
 
-Always create a descriptive branch for your work. Use the following format:
+Always create a descriptive branch for your work based on `devlab`. Use the following format:
 *   `feature/feature-name` — for new features.
 *   `bugfix/bug-description` — for fixing existing issues.
 *   `hotfix/issue-description` — for urgent production fixes.
@@ -95,9 +98,10 @@ type(scope): description
 
 ## 📬 Submitting a Pull Request (PR)
 
-1.  **Fork the repository** and make your changes on a branch.
-2.  Ensure your code is linted and tests pass.
-3.  Commit your changes using conventional commit formats.
-4.  Push to your fork and submit a Pull Request to our `main` branch.
-5.  Link your PR to any open issue it resolves (e.g., `Closes #123`).
-6.  The project maintainers will review your changes and provide feedback. Thank you for your contribution!
+1.  **Fork the repository** and clone it locally.
+2.  Create your branch from the **`devlab`** branch: `git checkout -b feature/my-feature devlab`.
+3.  Implement your changes, ensure your code is linted and tests pass.
+4.  Commit your changes using conventional commit formats.
+5.  Push to your fork and submit a Pull Request targeting our **`devlab`** branch.
+6.  Link your PR to any open issue it resolves (e.g., `Closes #123`).
+7.  The project maintainers will review your changes and provide feedback. Thank you for your contribution!
