@@ -1,0 +1,65 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+vendor/
+
+# Build and distribution outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+target/
+public/hot/
+public/storage
+storage/*.key
+
+# Laravel specific ignores
+.env
+.env.backup
+.env.production
+/bootstrap/ssr
+/public/build
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/app/public/*
+/storage/logs/*
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
+
+# Testing and coverage
+coverage/
+.nyc_output/
+.phpunit.result.cache
+
+# Databases & local servers
+.local_db/
+meilisearch_data/
+meilisearch.db
+.pnpm-store/
+.turbo/
+.eslintcache

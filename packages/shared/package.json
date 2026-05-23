@@ -1,0 +1,13 @@
+{
+  "name": "@mozdev/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared JavaScript/TypeScript utilities, API models, and helpers",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "echo 'Build shared helpers package'",
+    "lint": "echo 'Lint shared helpers package'"
+  },
+  "dependencies": {}
+}

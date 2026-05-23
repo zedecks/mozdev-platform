@@ -1,0 +1,16 @@
+{
+  "name": "@mozdev/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared UI Component Library and Design System for mozdev-platform",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "echo 'Build design system package'",
+    "lint": "echo 'Lint design system package'"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "tailwindcss": "^3.0.0"
+  }
+}

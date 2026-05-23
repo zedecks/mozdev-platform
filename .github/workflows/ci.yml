@@ -1,0 +1,41 @@
+name: Continuous Integration
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-workspace:
+    name: Validate Workspace Configs
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-size: 18
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v2
+        with:
+          version: 8
+
+      - name: Verify package.json syntax
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('package.json', 'utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('apps/web/package.json', 'utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('packages/ui/package.json', 'utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('packages/shared/package.json', 'utf8'))"
+
+      - name: Validate workspace config
+        run: |
+          if [ ! -f pnpm-workspace.yaml ]; then
+            echo "pnpm-workspace.yaml not found!"
+            exit 1
+          fi
+          echo "Monorepo configuration is valid."

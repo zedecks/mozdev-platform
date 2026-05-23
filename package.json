@@ -1,0 +1,22 @@
+{
+  "name": "mozdev-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open Tech Community Platform & Digital Ecosystem for Mozambican Developers",
+  "author": "Zedecks IT Open Source Initiative & Edmilson Muacigarro (iradoweck)",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter=web dev",
+    "api:dev": "pnpm --filter=api dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.0"
+  }
+}
