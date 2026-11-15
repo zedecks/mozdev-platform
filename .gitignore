@@ -63,3 +63,9 @@ meilisearch.db
 .pnpm-store/
 .turbo/
 .eslintcache
+
+# AI Agents & Context Directories
+.agent/
+.agents/
+.gemini/
+.system_generated/

@@ -4,7 +4,7 @@
   "private": true,
   "description": "Frontend client for the mozdev-platform (React / Vue)",
   "scripts": {
-    "dev": "echo 'Frontend dev server placeholder'",
+    "dev": "echo 'Frontend dev server placeholder' -p 4000",
     "build": "echo 'Frontend build placeholder'",
     "lint": "echo 'Frontend lint placeholder'"
   },
